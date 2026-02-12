@@ -1,0 +1,78 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1>Analytics Dashboard</h1>
+
+<h2>Sales Summary</h2>
+<p>Total Items Sold: <span id="totalItems">0</span></p>
+<p>Total Revenue: ₹<span id="totalRevenue">0</span></p>
+<p>Total Tax Collected: ₹<span id="totalTax">0</span></p>
+
+<hr>
+
+<h2>Sales Graph</h2>
+<canvas id="salesChart" width="400" height="200"></canvas>
+
+<hr>
+
+<h2>AI Suggestions</h2>
+<ul id="aiSuggestions"></ul>
+
+<!-- Chart.js CDN -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script>
+async function loadSummary() {
+    const res = await fetch("/summary");
+    const data = await res.json();
+
+    document.getElementById("totalItems").innerText = data.total_items_sold;
+    document.getElementById("totalRevenue").innerText = data.total_revenue;
+    document.getElementById("totalTax").innerText = data.total_tax_collected;
+}
+
+async function loadGraph() {
+    const res = await fetch("/graph/sales_by_item");
+    const data = await res.json();
+
+    const labels = Object.keys(data);
+    const values = Object.values(data);
+
+    const ctx = document.getElementById("salesChart").getContext("2d");
+
+    new Chart(ctx, {
+        type: "bar",
+        data: {
+            labels: labels,
+            datasets: [{
+                label: "Items Sold",
+                data: values
+            }]
+        }
+    });
+}
+
+async function loadAISuggestions() {
+    const res = await fetch("/ai_suggestions");
+    const data = await res.json();
+
+    const list = document.getElementById("aiSuggestions");
+    list.innerHTML = "";
+
+    data.forEach(suggestion => {
+        const li = document.createElement("li");
+        li.innerText = suggestion;
+        list.appendChild(li);
+    });
+}
+
+function loadAnalytics() {
+    loadSummary();
+    loadGraph();
+    loadAISuggestions();
+}
+
+window.onload = loadAnalytics;
+</script>
+
+{% endblock %}

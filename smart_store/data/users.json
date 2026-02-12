@@ -1,0 +1,29 @@
+{
+    "admin": {
+        "password": "<hashed value>"
+    },
+    "virat": {
+        "password": "scrypt:32768:8:1$tsewtOsOngHv38Di$d4a227281e04ba87c193a239315e85ea15b77bacd1bdcb8dfe5e1af1461ea18e96f295e034ac7b346e07ee099640c64b1915b8d90dbf5446ef126e4f7afe03a9"
+    },
+    "abc": {
+        "password": "scrypt:32768:8:1$ZoFAnBFWrrWXZ1Mh$f3220d57cde6a9e6a11f167860039744e634c27e9f746af4c363ddf0ea288d2803cc51ba075069cfaeaa22dbda3e6d9444d80ba0e9f2c9350d6f026db74447ca"
+    },
+    "leo": {
+        "password": "scrypt:32768:8:1$PsZmvMfs9LMwS1nv$08704a2e2db1ade46842d452537e1ff42a109e1befd9aec0c62e179e420120824ee55740bd604156f63d4fe23a1e9440a49e329abfbd545e19ba56236a69cbed"
+    },
+    "ekril": {
+        "password": "scrypt:32768:8:1$GNgguSdcbsVpBQ3V$911eacad373d8705daf3780fbef2dfe9c36c16775d967ed458413459fb2bd55a0720a169e7703038b7cdaaa9aa2288efe638f59ef45da5dc7070d525a7d14d36"
+    },
+    "tanisha": {
+        "password": "scrypt:32768:8:1$WCPBBG7oCLtddk0a$13d1bd0819c9f5a46cca724323ab57bee81dae57831c5cfa38ac3fb417220d0836e340c9fce7beb71e4a2e865c4dd992987417dacfe11cce612beadb694d3987"
+    },
+    "shut": {
+        "password": "scrypt:32768:8:1$JPQYL2LL6rIcNshP$559f3d0357a5f34e9ad41e9b612e29cf9c5179d08034a936e54e1bd2a3db143de4f47ad8fb98e5743cd8a147c6758e51f94ecc8133eb6de7470c5731626dd92b"
+    },
+    "ek": {
+        "password": "scrypt:32768:8:1$XvGblBtkkGCEKQSN$71bddbf41cc3cb0330b2daa91e5c4054927dbb027c9958d075b069b45d2575debb1970c152518c9425f9f1892e6c5eb7ac9f6459e6a2198a0560135c5b32a8ed"
+    },
+    "tani": {
+        "password": "scrypt:32768:8:1$jZkiBTqnFbFeSKYC$399a37a54a225163f34d43aa503927b002a83d9b73f77222399aafa318e30a5c050ab6c9da632f4496ce907e7759d04ade464774f1d7b6c58ef053874a96d691"
+    }
+}

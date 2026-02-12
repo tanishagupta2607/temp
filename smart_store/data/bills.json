@@ -1,0 +1,29 @@
+{
+    "B2": {
+        "items": [
+            {
+                "item_id": "101",
+                "name": "Milk",
+                "price": 30.0,
+                "quantity": 2,
+                "total": 60.0
+            }
+        ],
+        "subtotal": 60.0,
+        "tax_percent": 18,
+        "tax_amount": 10.8,
+        "total": 70.8
+    },
+    "B1": {
+        "items": [],
+        "total": 0,
+        "tax": 0,
+        "grand_total": 0
+    },
+    "B3": {
+        "items": [],
+        "total": 0,
+        "tax": 0,
+        "grand_total": 0
+    }
+}

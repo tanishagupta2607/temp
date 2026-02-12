@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1>Inventory</h1>
+
+<button onclick="loadInventory()">Refresh Inventory</button>
+
+<pre id="inventoryOutput">Loading inventory...</pre>
+
+<script>
+function loadInventory() {
+    fetch("/get_inventory")
+        .then(response => response.json())
+        .then(data => {
+            console.log("Inventory data:", data);
+            document.getElementById("inventoryOutput").innerText =
+                JSON.stringify(data, null, 2);
+        })
+        .catch(error => {
+            console.error("Error:", error);
+            document.getElementById("inventoryOutput").innerText =
+                "Error loading inventory";
+        });
+}
+
+// run automatically when page loads
+document.addEventListener("DOMContentLoaded", loadInventory);
+</script>
+
+{% endblock %}
